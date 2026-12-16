@@ -1,7 +1,7 @@
 {
   "name": "cuda-toolkit",
   "description": "GitHub Action to install the NVIDIA CUDA Toolkit",
-  "version": "0.2.34",
+  "version": "0.2.35",
   "author": "Jim Verheijde",
   "contributors" : [
     {
@@ -19,7 +19,7 @@
     "url": "https://github.com/N-Storm/cuda-toolkit/issues"
   },
   "volta": {
-    "node": "20.12.2"
+    "node": "24.24.0"
   },
   "license": "MIT",
   "dependencies": {
@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@types/jest": "^29.5.11",
-    "@types/node": "^20.12.7",
+    "@types/node": "^24.19.5",
     "@typescript-eslint/eslint-plugin": "^7.7.0",
     "@typescript-eslint/parser": "^7.7.0",
     "@vercel/ncc": "^0.38.1",
